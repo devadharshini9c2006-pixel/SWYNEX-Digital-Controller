@@ -34,12 +34,13 @@ All four logic inputs must be present and binary (0 or 1). Missing values are re
 1. Keep the supplied CSVs unchanged as source inputs.
 2. Generate `truth_table.csv` from all 16 binary combinations using the documented equation.
 3. Run `controller_logic.py` to evaluate inputs.
-4. Review `validation-results.csv` and `validation-evidence.txt` for the three tests and the 16 source-record comparisons.
+4. Review `validation-results.csv` and `validation-evidence.txt` for the four validation tests and the 16 source-record comparisons.
 
 ## Validation summary
 - Normal input: (reset=0, enable=1, input_a=1, input_b=1) → output 1.
 - Missing input: input_a absent → rejected with a missing-input error.
 - Constraint violation: input_a=2 → rejected as non-binary.
+- Reset test: (reset=1, enable=1, input_a=1, input_b=1) → output 0.
 - All 16 supplied practice records are compared against the proposed equation in `validation-evidence.txt`.
 
 ## Limitations
