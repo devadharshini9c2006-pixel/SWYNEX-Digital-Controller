@@ -1,0 +1,27 @@
+SWYNEX TASK 1 — VALIDATION LOG
+================================
+
+Practice data rows checked: 16
+Rows matching proposed equation: 16 / 16
+
+T01: expected=0, observed=0, result=PASS
+T02: expected=0, observed=0, result=PASS
+T03: expected=0, observed=0, result=PASS
+T04: expected=0, observed=0, result=PASS
+T05: expected=0, observed=0, result=PASS
+T06: expected=0, observed=0, result=PASS
+T07: expected=0, observed=0, result=PASS
+T08: expected=1, observed=1, result=PASS
+T09: expected=0, observed=0, result=PASS
+T10: expected=0, observed=0, result=PASS
+T11: expected=0, observed=0, result=PASS
+T12: expected=0, observed=0, result=PASS
+T13: expected=0, observed=0, result=PASS
+T14: expected=0, observed=0, result=PASS
+T15: expected=0, observed=0, result=PASS
+T16: expected=0, observed=0, result=PASS
+
+Additional validation tests:
+T01: PASS | expected=1 | observed=1
+T02: PASS | expected=REJECT missing input | observed=MISSING_INPUT: input_a
+T03: PASS | expected=REJECT non-binary input | observed=INVALID_BINARY_INPUT: input_a

@@ -1,0 +1,9 @@
+SWYNEX TASK 1 — ASSUMPTIONS AND DECISIONS
+
+1. Logic inputs reset, enable, input_a and input_b are binary: 0 or 1.
+2. Output equation inferred from all 16 supplied practice records: Y = NOT(reset) AND enable AND input_a AND input_b.
+3. Reset is active-HIGH and takes priority over enable.
+4. Clock is assumed rising-edge; reset is assumed synchronous. These timing details are not supplied in the CSV and are documented assumptions.
+5. Enable=0 gives output 0; no state-hold behaviour is inferred.
+6. Missing inputs and non-binary values are rejected rather than silently defaulted.
+7. This is a fictional logic simulation, not production or physical hardware validation.
