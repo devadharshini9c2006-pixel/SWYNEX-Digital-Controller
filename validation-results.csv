@@ -2,3 +2,4 @@ test_id,test_case,expected,observed,pass_fail,evidence
 T01,"Normal input: reset=0, enable=1, input_a=1, input_b=1",1,1,PASS,controller_logic.py returned 1; matches practice-data.csv T08
 T02,Missing input: input_a is blank/None,REJECT missing input,MISSING_INPUT: input_a,PASS,controller_logic.py raised a missing-input validation error; no default substituted
 T03,Constraint violation: input_a=2 (only 0 or 1 allowed),REJECT non-binary input,INVALID_BINARY_INPUT: input_a,PASS,controller_logic.py raised a binary-range validation error
+T04,"Reset test: reset=1, enable=1, input_a=1, input_b=1",0,0,PASS,controller_logic.py returned 0; reset overrides enabled inputs
